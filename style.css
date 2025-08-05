@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ 
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #689B8A;
+    padding: 10px 20px;
+    position: relative;
+}
+
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding-left: 10px;
+    flex: 1;
+    text-align: center;
+    font-size: 2rem;
+    color: #280A3E ;
+}
+
+.image{
+    height: 50px;
+    width: auto;
+    border-radius: 50px;
+    position: absolute;
+    left: 10px;
+}
+
+h3{
+    font-family: sans-serif;
+    font-size: 20px ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5%;
+    color: #4B0082;
+    animation: slideFade 1s ease-in-out;
+
+}
+
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.thinkImg{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    border-radius: 10%;
+}
+
+.write input{
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
+    background-color: #F9CB99 ;
+    color : #333333
+
+}
+
+input::placeholder {
+    color: #6e4c2f;
+}
+
+
+.btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    gap: 10px;
+}
+
+#submit{
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #F2EDD1;
+    color: black;
+    cursor: pointer;
+
+}
+
+#submit:hover{
+    background-color: darksalmon;
+    transform: scale(1.05);
+}
+
+.hint{
+    margin-top: 20px;
+    font-size: 18px;
+    color: crimson;
+}
+
+#again{
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #CFFFE2;
+    color: black;
+    cursor: pointer;
+    display: none;
+}
+
+#again:hover{
+    background-color: #A2D5C6;
+    transform: scale(1.05);
+}
+
+
+#msg{
+    text-align: center;
+    font-size: 20px;
+    color: #280A3E;
+    margin-top: 20px;
+}
+#guesses{
+    text-align: center;
+    font-size: 20px;
+    color: #280A3E;
+    margin-top: 20px;
+}
+
+#toggleBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #689B8A;
+    color: black;
+    cursor: pointer;
+}
+    
+
+
+
